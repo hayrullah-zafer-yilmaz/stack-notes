@@ -1,0 +1,307 @@
+.sn-diagram {
+  margin: var(--sn-space-lg) 0;
+  padding: var(--sn-space-lg) var(--sn-space-lg) var(--sn-space-md);
+  background-color: var(--sn-color-surface-container-lowest);
+  border: 1px solid var(--sn-color-outline-variant);
+  border-radius: var(--sn-rounded-xl);
+}
+
+.sn-diagram__canvas {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.sn-diagram__canvas > svg {
+  display: block;
+  width: 100%;
+  min-width: 560px;
+  height: auto;
+  margin: 0 auto;
+  font-family: var(--sn-font-sans);
+}
+
+.sn-diagram figcaption {
+  margin-top: var(--sn-space-md);
+  padding-top: var(--sn-space-sm);
+  border-top: 1px solid var(--sn-color-outline-variant);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--sn-color-on-surface-variant);
+}
+
+.sn-diagram figcaption strong {
+  color: var(--sn-color-on-surface);
+  font-weight: 600;
+}
+
+.sn-diagram .n {
+  fill: var(--sn-color-surface-container-low);
+  stroke: var(--sn-color-outline);
+  stroke-width: 1.25;
+}
+
+.sn-diagram .n-strong {
+  fill: var(--sn-color-surface-container-high);
+  stroke: var(--sn-color-outline);
+  stroke-width: 1.25;
+}
+
+.sn-diagram .n-accent {
+  fill: var(--sn-color-primary-container);
+  stroke: var(--sn-color-primary);
+  stroke-width: 1.25;
+}
+
+.sn-diagram .n-info {
+  fill: var(--sn-color-secondary-container);
+  stroke: var(--sn-color-secondary);
+  stroke-width: 1.25;
+}
+
+.sn-diagram .n-tip {
+  fill: var(--sn-color-tertiary-container);
+  stroke: var(--sn-color-tertiary);
+  stroke-width: 1.25;
+}
+
+.sn-diagram .n-warn {
+  fill: var(--sn-color-warning-container);
+  stroke: var(--sn-color-warning);
+  stroke-width: 1.25;
+}
+
+.sn-diagram .n-danger {
+  fill: var(--sn-color-error-container);
+  stroke: var(--sn-color-error);
+  stroke-width: 1.25;
+}
+
+.sn-diagram .n-ghost {
+  fill: none;
+  stroke: var(--sn-color-outline);
+  stroke-width: 1.25;
+  stroke-dasharray: 5 4;
+}
+
+.sn-diagram .n-plain {
+  fill: var(--sn-color-surface-container-lowest);
+  stroke: var(--sn-color-outline);
+  stroke-width: 1.25;
+}
+
+.sn-diagram text {
+  fill: var(--sn-color-on-surface);
+  font-size: 14px;
+}
+
+.sn-diagram .t {
+  font-size: 14px;
+}
+
+.sn-diagram .t-lg {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.sn-diagram .t-sm {
+  font-size: 12px;
+}
+
+.sn-diagram .t-xs {
+  font-size: 11px;
+}
+
+.sn-diagram .t-b {
+  font-weight: 600;
+}
+
+.sn-diagram .t-mono {
+  font-family: var(--sn-font-mono);
+}
+
+.sn-diagram .t-muted {
+  fill: var(--sn-color-on-surface-variant);
+}
+
+.sn-diagram .t-accent {
+  fill: var(--sn-color-primary);
+}
+
+.sn-diagram .t-info {
+  fill: var(--sn-color-secondary);
+}
+
+.sn-diagram .t-tip {
+  fill: var(--sn-color-tertiary);
+}
+
+.sn-diagram .t-warn {
+  fill: var(--sn-color-warning);
+}
+
+.sn-diagram .t-danger {
+  fill: var(--sn-color-error);
+}
+
+.sn-diagram .t-on-accent {
+  fill: var(--sn-color-on-primary-container);
+}
+
+.sn-diagram .t-on-info {
+  fill: var(--sn-color-on-secondary-container);
+}
+
+.sn-diagram .t-on-tip {
+  fill: var(--sn-color-on-tertiary-container);
+}
+
+.sn-diagram .t-on-warn {
+  fill: var(--sn-color-on-warning-container);
+}
+
+.sn-diagram .t-on-danger {
+  fill: var(--sn-color-on-error-container);
+}
+
+.sn-diagram text,
+.sn-diagram .t-c {
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+.sn-diagram .t-start {
+  text-anchor: start;
+}
+
+.sn-diagram .t-end {
+  text-anchor: end;
+}
+
+.sn-diagram .l {
+  fill: none;
+  stroke: var(--sn-color-on-surface-variant);
+  stroke-width: 1.5;
+}
+
+.sn-diagram .l-thin {
+  stroke-width: 1;
+}
+
+.sn-diagram .l-accent {
+  fill: none;
+  stroke: var(--sn-color-primary);
+  stroke-width: 1.75;
+}
+
+.sn-diagram .l-info {
+  fill: none;
+  stroke: var(--sn-color-secondary);
+  stroke-width: 1.5;
+}
+
+.sn-diagram .l-tip {
+  fill: none;
+  stroke: var(--sn-color-tertiary);
+  stroke-width: 1.5;
+}
+
+.sn-diagram .l-warn {
+  fill: none;
+  stroke: var(--sn-color-warning);
+  stroke-width: 1.5;
+}
+
+.sn-diagram .l-danger {
+  fill: none;
+  stroke: var(--sn-color-error);
+  stroke-width: 1.5;
+}
+
+.sn-diagram .l-dash {
+  stroke-dasharray: 5 4;
+}
+
+.sn-diagram .l-axis {
+  fill: none;
+  stroke: var(--sn-color-outline);
+  stroke-width: 2;
+}
+
+.sn-diagram .ah {
+  fill: var(--sn-color-on-surface-variant);
+}
+
+.sn-diagram .ah-accent {
+  fill: var(--sn-color-primary);
+}
+
+.sn-diagram .ah-info {
+  fill: var(--sn-color-secondary);
+}
+
+.sn-diagram .ah-tip {
+  fill: var(--sn-color-tertiary);
+}
+
+.sn-diagram .ah-warn {
+  fill: var(--sn-color-warning);
+}
+
+.sn-diagram .ah-danger {
+  fill: var(--sn-color-error);
+}
+
+.sn-diagram .dot {
+  fill: var(--sn-color-surface-container-lowest);
+  stroke: var(--sn-color-on-surface-variant);
+  stroke-width: 2;
+}
+
+.sn-diagram .dot-accent {
+  fill: var(--sn-color-primary);
+  stroke: var(--sn-color-primary);
+  stroke-width: 2;
+}
+
+.sn-diagram__hint {
+  display: none;
+}
+
+@media (max-width: 639px) {
+  .sn-diagram {
+    margin: 24px -24px;
+    padding: 16px 0 12px;
+    border-left: none;
+    border-right: none;
+    border-radius: 0;
+  }
+
+  .sn-diagram__canvas {
+    padding: 0 16px;
+  }
+
+  .sn-diagram figcaption {
+    margin: 12px 16px 0;
+  }
+
+  .vp-doc .sn-diagram__hint {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin: 10px 0 0;
+    font-size: 12px;
+    line-height: 1.4;
+    color: var(--sn-color-neutral);
+  }
+
+  .sn-diagram__hint svg {
+    width: 14px;
+    height: 14px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+}

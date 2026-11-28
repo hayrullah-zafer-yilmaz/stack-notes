@@ -1,0 +1,20 @@
+{
+  "name": "stack-notes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Turkish-language, chaptered study notes, built with VitePress.",
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "three": "^0.187.0",
+    "vitepress": "^1.6.4"
+  }
+}

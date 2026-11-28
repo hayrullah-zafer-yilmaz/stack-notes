@@ -1,0 +1,53 @@
+:root {
+  --sn-color-primary: #d4f26c;
+  --sn-color-on-primary: #11130c;
+  --sn-color-primary-container: #283010;
+  --sn-color-on-primary-container: #ecf8c4;
+  --sn-color-secondary: #93bbe3;
+  --sn-color-on-secondary: #ffffff;
+  --sn-color-secondary-container: #1b2836;
+  --sn-color-on-secondary-container: #d5e5f5;
+  --sn-color-tertiary: #8fcaa9;
+  --sn-color-on-tertiary: #11130c;
+  --sn-color-tertiary-container: #192b22;
+  --sn-color-on-tertiary-container: #d2ebdc;
+  --sn-color-warning: #f0b46a;
+  --sn-color-on-warning: #ffffff;
+  --sn-color-warning-container: #33240f;
+  --sn-color-on-warning-container: #f8dfbf;
+  --sn-color-error: #f2b8b5;
+  --sn-color-on-error: #ffffff;
+  --sn-color-error-container: #3a1816;
+  --sn-color-on-error-container: #f9dedc;
+  --sn-color-neutral: #8a8d80;
+  --sn-color-surface: #0f100d;
+  --sn-color-surface-container-lowest: #0b0c09;
+  --sn-color-surface-container-low: #141511;
+  --sn-color-surface-container: #191b16;
+  --sn-color-surface-container-high: #23251f;
+  --sn-color-on-surface: #eff1e8;
+  --sn-color-on-surface-variant: #a5a99b;
+  --sn-color-outline: #33362d;
+  --sn-color-outline-variant: #262922;
+  --sn-color-inverse-surface: #d4f26c;
+  --sn-color-inverse-surface-hover: #e1f794;
+  --sn-color-inverse-on-surface: #11130c;
+
+  --sn-font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --sn-font-mono: ui-monospace, 'Menlo', 'Monaco', 'Consolas', monospace;
+
+  --sn-rounded-sm: 4px;
+  --sn-rounded-md: 6px;
+  --sn-rounded-lg: 10px;
+  --sn-rounded-xl: 14px;
+  --sn-rounded-full: 9999px;
+
+  --sn-space-xs: 4px;
+  --sn-space-sm: 8px;
+  --sn-space-md: 16px;
+  --sn-space-lg: 24px;
+  --sn-space-2xl: 48px;
+  --sn-space-3xl: 64px;
+
+  --sn-motion-state-change: 150ms ease-out;
+}

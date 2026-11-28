@@ -1,0 +1,150 @@
+:root {
+  --vp-font-family-base: var(--sn-font-sans);
+  --vp-font-family-mono: var(--sn-font-mono);
+
+  --vp-c-bg: var(--sn-color-surface);
+  --vp-c-bg-alt: var(--sn-color-surface-container-low);
+  --vp-c-bg-elv: var(--sn-color-surface-container-lowest);
+  --vp-c-bg-soft: var(--sn-color-surface-container);
+
+  --vp-c-text-1: var(--sn-color-on-surface);
+  --vp-c-text-2: var(--sn-color-on-surface-variant);
+  --vp-c-text-3: var(--sn-color-neutral);
+
+  --vp-c-border: var(--sn-color-outline);
+  --vp-c-divider: var(--sn-color-outline-variant);
+  --vp-c-gutter: var(--sn-color-outline-variant);
+
+  --vp-c-brand-1: var(--sn-color-primary);
+  --vp-c-brand-2: var(--sn-color-on-primary-container);
+  --vp-c-brand-3: var(--sn-color-primary);
+  --vp-c-brand-soft: var(--sn-color-primary-container);
+
+  --vp-c-default-soft: var(--sn-color-surface-container);
+
+  --vp-c-tip-1: var(--sn-color-tertiary);
+  --vp-c-tip-2: var(--sn-color-on-tertiary-container);
+  --vp-c-tip-3: var(--sn-color-tertiary);
+  --vp-c-tip-soft: var(--sn-color-tertiary-container);
+
+  --vp-c-note-1: var(--sn-color-secondary);
+  --vp-c-note-2: var(--sn-color-on-secondary-container);
+  --vp-c-note-3: var(--sn-color-secondary);
+  --vp-c-note-soft: var(--sn-color-secondary-container);
+
+  --vp-c-warning-1: var(--sn-color-warning);
+  --vp-c-warning-2: var(--sn-color-on-warning-container);
+  --vp-c-warning-3: var(--sn-color-warning);
+  --vp-c-warning-soft: var(--sn-color-warning-container);
+
+  --vp-c-danger-1: var(--sn-color-error);
+  --vp-c-danger-2: var(--sn-color-on-error-container);
+  --vp-c-danger-3: var(--sn-color-error);
+  --vp-c-danger-soft: var(--sn-color-error-container);
+
+  --vp-c-caution-1: var(--sn-color-error);
+  --vp-c-caution-2: var(--sn-color-on-error-container);
+  --vp-c-caution-3: var(--sn-color-error);
+  --vp-c-caution-soft: var(--sn-color-error-container);
+
+  --vp-custom-block-info-bg: var(--sn-color-surface-container-low);
+  --vp-custom-block-info-text: var(--sn-color-on-surface);
+  --vp-custom-block-info-code-bg: color-mix(in srgb, var(--sn-color-primary) 12%, transparent);
+  --vp-custom-block-tip-text: var(--sn-color-on-tertiary-container);
+  --vp-custom-block-tip-code-bg: color-mix(in srgb, var(--sn-color-tertiary) 12%, transparent);
+  --vp-custom-block-warning-text: var(--sn-color-on-warning-container);
+  --vp-custom-block-warning-code-bg: color-mix(in srgb, var(--sn-color-warning) 12%, transparent);
+  --vp-custom-block-danger-text: var(--sn-color-on-error-container);
+  --vp-custom-block-danger-code-bg: color-mix(in srgb, var(--sn-color-error) 12%, transparent);
+  --vp-custom-block-details-bg: var(--sn-color-surface-container);
+  --vp-custom-block-details-text: var(--sn-color-on-surface);
+  --vp-custom-block-details-code-bg: var(--sn-color-surface-container-high);
+
+  --vp-code-bg: var(--sn-color-surface-container);
+  --vp-code-color: var(--sn-color-primary);
+  --vp-code-block-bg: var(--sn-color-surface-container);
+  --vp-code-line-highlight-color: color-mix(in srgb, var(--sn-color-primary) 12%, transparent);
+
+  --vp-button-brand-border: transparent;
+  --vp-button-brand-bg: var(--sn-color-inverse-surface);
+  --vp-button-brand-hover-bg: var(--sn-color-inverse-surface-hover);
+  --vp-button-brand-active-bg: var(--sn-color-inverse-surface);
+  --vp-button-brand-text: var(--sn-color-inverse-on-surface);
+  --vp-button-brand-hover-text: var(--sn-color-inverse-on-surface);
+  --vp-button-brand-active-text: var(--sn-color-inverse-on-surface);
+  --vp-button-alt-bg: var(--sn-color-surface-container);
+  --vp-button-alt-hover-bg: var(--sn-color-surface-container-high);
+  --vp-button-alt-active-bg: var(--sn-color-surface-container-high);
+  --vp-button-alt-text: var(--sn-color-on-surface);
+  --vp-button-alt-hover-text: var(--sn-color-on-surface);
+  --vp-button-alt-border: transparent;
+  --vp-button-alt-hover-border: transparent;
+
+}
+
+.VPButton.medium,
+.VPButton.big {
+  border-radius: var(--sn-rounded-md) !important;
+  transition: background-color var(--sn-motion-state-change), color var(--sn-motion-state-change);
+}
+
+.vp-doc :not(pre) > code {
+  border-radius: var(--sn-rounded-sm);
+}
+
+.vp-doc .vp-code-group .tabs {
+  border-radius: var(--sn-rounded-lg) var(--sn-rounded-lg) 0 0;
+}
+
+.vp-doc table {
+  display: table;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--sn-color-outline-variant);
+  border-radius: var(--sn-rounded-lg);
+  overflow: hidden;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+@media (max-width: 767px) {
+  .vp-doc table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+.vp-doc th,
+.vp-doc td {
+  border: none;
+  border-bottom: 1px solid var(--sn-color-outline-variant);
+}
+
+.vp-doc tr:last-child td {
+  border-bottom: none;
+}
+
+.vp-doc th {
+  background-color: var(--sn-color-surface-container-low);
+  color: var(--sn-color-on-surface);
+  font-weight: 600;
+}
+
+.vp-doc tr {
+  background-color: var(--sn-color-surface-container-lowest);
+  border-top: none;
+}
+
+.vp-doc tr:nth-child(2n) {
+  background-color: var(--sn-color-surface);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
